@@ -1,0 +1,25 @@
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# CMake
+build/
+cmake-build-*/
+out/
+
+# Compiled files
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+*.ilk
+*.pch
+
+# Temporary files
+*.tmp
+*.log
